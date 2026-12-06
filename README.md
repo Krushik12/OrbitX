@@ -1,5 +1,4 @@
-# OrbitX
-A web-based academic resource and learning management platform for CDAC students.
+
 # OrbitX – Academic Resource & Learning Management Platform
 
 OrbitX is a web-based academic resource and learning management platform designed to help CDAC students access academic resources, manage assignments, track learning activities, and monitor their academic progress.
